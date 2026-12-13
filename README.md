@@ -9,6 +9,8 @@ Grafo 3D para estudiar la **relación de ideas** del curso de filosofía. Cada n
 ```
 
 O haz doble clic en `index.html`. No necesita internet ni instalar nada: la librería 3D está en `vendor/`.
+`index.html` lleva **todo adentro** (estilos, librería, datos y app): para verlo en otra computadora basta con copiar ese archivo.
+Se genera con `python3 construir.py`; si cambias `plantilla.html`, `style.css`, `app.js` o `data/datos.js`, vuelve a correrlo. Si `data/datos.js` está junto a `index.html`, se usa ese.
 Si tu navegador bloquea archivos locales, usa `./iniciar.sh --servidor` (levanta `python3 -m http.server` en http://localhost:8000).
 
 ## Cómo se usa
@@ -88,12 +90,14 @@ La etapa 1 toma el tono más claro del color del autor y la última el más fuer
 
 ## Contenido inicial
 
-Los 241 conceptos y sus temas salen de tu lista de estudio por tema y autor. Si un término aparece en varios temas (por ejemplo «élan vital» en Progreso, Vida y Unidad), es un solo nodo unido a todos ellos. Importancia inicial: 3 si aparece en 1 tema, 4 en 2 y 5 en 3 o más; dominio inicial: 1. Las definiciones, años, libros y los 194 enlaces entre autores son una primera versión: **revísalos contra tus apuntes**.
+Los 256 conceptos y sus temas salen de tu lista de estudio por tema y autor, más 15 que se vieron en clase y faltaban. Si un término aparece en varios temas (por ejemplo «élan vital» en Progreso, Vida y Unidad), es un solo nodo unido a todos ellos. La importancia sale de cuánto aparece cada idea en las clases y lecturas: 5 imprescindible, 4 clave, 3 conocer, 2 si sobra tiempo, 1 casi no aparece en el material. Dominio inicial: 1. Las definiciones, años, libros y los 220 enlaces entre autores son una primera versión: **revísalos contra tus apuntes**.
 
 ## Archivos
 
 ```
-index.html        estructura de la página
+index.html        la app completa en un archivo (generado, no se edita)
+plantilla.html    estructura de la página
+construir.py      junta todo en index.html
 style.css         estilos (claro / oscuro)
 app.js            grafo 3D, filtros, línea de tiempo y tablas
 data/datos.js     ← tus datos

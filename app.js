@@ -113,7 +113,13 @@ applyTheme();
 /* ================= grafo 3D ================= */
 const T = window.THREE;
 const el = $('#graph');
-const Graph = new window.ForceGraph3D(el, { controlType: 'orbit' });
+let Graph;
+try {
+  Graph = new window.ForceGraph3D(el, { controlType: 'orbit' });
+} catch (err) {
+  el.innerHTML = '<div class="sin-webgl"><b>Este navegador no puede mostrar gráficos 3D.</b><br>Activa la «aceleración por hardware» en la configuración del navegador y vuelve a abrir la página, o prueba con otro navegador.</div>';
+  throw err;
+}
 let graphData = { nodes: [], links: [] };
 const sel = { id: null };      // id de nodo seleccionado (concepto o 't:tema')
 let hoverId = null;
@@ -183,8 +189,11 @@ function makeLabel(text, strong, h) {
   g.strokeText(text, pad, c.height / 2);
   g.fillStyle = isDark() ? (strong ? '#ffffff' : '#e7e8ea') : (strong ? '#15171a' : '#2a2e34');
   g.fillText(text, pad, c.height / 2);
-  const tex = new T.CanvasTexture(c);
-  tex.colorSpace = T.SRGBColorSpace; tex.minFilter = T.LinearFilter;
+  // Los píxeles vacíos llevan el color del borde; si fueran negros, al reducirse ensuciarían la etiqueta.
+  const img = g.getImageData(0, 0, c.width, c.height), px = img.data, bg = isDark() ? [14, 16, 19] : [244, 243, 239];
+  for (let i = 0; i < px.length; i += 4) if (!px[i + 3]) { px[i] = bg[0]; px[i + 1] = bg[1]; px[i + 2] = bg[2]; }
+  const tex = new T.CanvasTexture(img);
+  tex.colorSpace = T.SRGBColorSpace; tex.minFilter = T.LinearMipmapLinearFilter; tex.generateMipmaps = true; tex.anisotropy = 4;
   const sp = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, depthWrite: false, depthTest: false }));
   sp.scale.set(h * c.width / c.height, h, 1);
   sp.renderOrder = 10;
@@ -207,8 +216,8 @@ function nodeObject(n) {
     g.add(halo);
   }
   const name = n.kind === 'tema' ? n.ref.nombre.toUpperCase() : short(n.ref.nombre);
-  const label = makeLabel(name, n.kind === 'tema', n.kind === 'tema' ? 12 : 6.5);
-  label.position.y = r + (n.kind === 'tema' ? 9 : 5);
+  const label = makeLabel(name, n.kind === 'tema', n.kind === 'tema' ? 18 : 8.5);
+  label.position.y = r + (n.kind === 'tema' ? 11 : 5.5);
   g.add(label);
   n.__o = { mesh, mat, halo, label, baseOpacity: mat.opacity, haloOpacity: halo ? halo.material.opacity : 0 };
   styleNode(n);
@@ -509,7 +518,46 @@ Graph
 Graph.scene().add(axis);
 Graph.lights().forEach(l => { if (l.isAmbientLight) l.intensity = 1.4; });
 
-function fitSize() { Graph.width(el.clientWidth).height(el.clientHeight); }
+/* Zona libre del lienzo: lo que no tapan el panel izquierdo ni la línea de tiempo. */
+function freeArea() {
+  const w = el.clientWidth, h = el.clientHeight;
+  const left = ui.filtersOpen && w > 820 ? 312 : 0;
+  return { w, h, left, top: 16, right: w, bottom: h - 96 };
+}
+function fitSize() {
+  if (!el.clientWidth || !el.clientHeight) return;   // vista oculta
+  Graph.width(el.clientWidth).height(el.clientHeight);
+}
+/* Encuadra todo lo visible dentro de la zona libre, sea cual sea el tamaño de la ventana. */
+function fitView(ms = 800) {
+  const ns = graphData.nodes.filter(n => n.x != null && nodeVisible(n));
+  const A = freeArea();
+  if (!ns.length || !A.w || !A.h) return;
+  const pts = ns.map(n => new T.Vector3(n.x, n.y, n.z));
+  const cam = Graph.camera().clone();
+  const dir = cam.position.clone().sub(lookTarget()).normalize();
+  if (!dir.lengthSq()) dir.set(-.5, .3, .8).normalize();
+  cam.aspect = A.w / A.h; cam.updateProjectionMatrix();
+  const tgt = new T.Box3().setFromPoints(pts).getCenter(new T.Vector3());
+  const M2 = 34;   // margen en px para esferas y etiquetas
+  const fw = A.right - A.left - 2 * M2, fh = A.bottom - A.top - 2 * M2;
+  let dist = 1500;
+  for (let i = 0; i < 12; i++) {
+    cam.position.copy(tgt).addScaledVector(dir, dist); cam.lookAt(tgt); cam.updateMatrixWorld();
+    let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+    pts.forEach(p => {
+      const q = p.clone().project(cam), x = (q.x + 1) / 2 * A.w, y = (1 - q.y) / 2 * A.h;
+      x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
+    });
+    const pxToWorld = 2 * dist * Math.tan(cam.fov * Math.PI / 360) / A.h;
+    const right = new T.Vector3().setFromMatrixColumn(cam.matrixWorld, 0), up = new T.Vector3().setFromMatrixColumn(cam.matrixWorld, 1);
+    tgt.addScaledVector(right, ((x0 + x1) / 2 - (A.left + A.right) / 2) * pxToWorld);
+    tgt.addScaledVector(up, ((A.top + A.bottom) / 2 - (y0 + y1) / 2) * pxToWorld);
+    dist = clamp(dist * clamp(Math.max((x1 - x0) / fw, (y1 - y0) / fh), .6, 1.6), 260, 6000);
+  }
+  const p = tgt.clone().addScaledVector(dir, dist);
+  Graph.cameraPosition({ x: p.x, y: p.y, z: p.z }, { x: tgt.x, y: tgt.y, z: tgt.z }, ms);
+}
 addEventListener('resize', fitSize);
 
 function rebuildGraph() {
@@ -661,7 +709,7 @@ function filtersChanged() {
     if (n && !nodeVisible(n)) select(null); else renderDetail();
   }
 }
-$('#tAll').onclick = () => { ui.temasFiltro = []; ui.paso.idx = 0; renderFilters(); filtersChanged(); setTimeout(() => Graph.zoomToFit(800, 40), 350); };
+$('#tAll').onclick = () => { ui.temasFiltro = []; ui.paso.idx = 0; renderFilters(); filtersChanged(); setTimeout(() => fitView(800), 350); };
 $('#aAll').onclick = () => { ui.hiddenAuthors = []; renderFilters(); filtersChanged(); };
 $('#aNone').onclick = () => { ui.hiddenAuthors = D.autores.map(a => a.id); renderFilters(); filtersChanged(); };
 $('#fDesde').onchange = e => { ui.desde = e.target.value === '' ? null : +e.target.value; filtersChanged(); };
@@ -941,7 +989,7 @@ function showView(v) {
 $$('nav.tabs button').forEach(b => b.onclick = () => showView(b.dataset.view));
 $$('#modeSeg button').forEach(b => b.onclick = () => {
   ui.mode = b.dataset.mode; saveUI(); applyMode();
-  setTimeout(() => Graph.zoomToFit(800, 60), 1200);
+  setTimeout(() => fitView(800), 1200);
 });
 $('#themeBtn').onclick = () => {
   ui.theme = isDark() ? 'light' : 'dark'; saveUI(); applyTheme();
@@ -1221,9 +1269,12 @@ const midYear = Math.round((yMin + yMax) / 2);
 cursorYear = midYear;
 renderTimeline();
 Graph.cameraPosition({ x: xOf(midYear) - 520, y: 300, z: 760 }, { x: xOf(midYear), y: 0, z: 0 });
-let fitted = false;
-const fitOnce = () => { if (!fitted) { fitted = true; Graph.zoomToFit(900, 40); } };
-Graph.onEngineStop(fitOnce);
-setTimeout(fitOnce, 2500);
+// Encuadre inicial: uno pronto y otro cuando el grafo se asienta, salvo que ya lo estés moviendo.
+let touched = false;
+['pointerdown', 'wheel', 'keydown'].forEach(ev => addEventListener(ev, () => { touched = true; }, { once: true, passive: true, capture: true }));
+const autoFit = () => { if (!touched) fitView(900); };
+setTimeout(autoFit, 2500);
+let settled = false;
+Graph.onEngineStop(() => { if (!settled) { settled = true; autoFit(); } });
 showView(location.hash === '#tablas' ? 'tablas' : 'grafo');
 })();

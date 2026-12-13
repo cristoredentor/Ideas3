@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ideas en el tiempo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Ideas<span>en el tiempo</span></div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-view="grafo" aria-selected="true">Grafo</button>
+    <button role="tab" data-view="tablas" aria-selected="false">Tablas</button>
+  </nav>
+  <div class="spacer"></div>
+  <div class="search">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    <input id="q" type="search" placeholder="Buscar concepto o autor" autocomplete="off" aria-label="Buscar">
+    <ul id="sugg" class="sugg" hidden></ul>
+  </div>
+  <div class="seg" id="modeSeg" title="Cómo se acomodan los nodos">
+    <button data-mode="tiempo">Tiempo</button>
+    <button data-mode="fuerzas">Por temas</button>
+  </div>
+  <button class="icon" id="themeBtn" title="Claro / oscuro" aria-label="Cambiar tema">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg>
+  </button>
+</header>
+
+<main>
+  <!-- ===== GRAFO ===== -->
+  <section id="view-grafo" class="view">
+    <div id="graph"></div>
+
+    <aside id="filters" class="panel left">
+      <div class="panel-head">
+        <div class="seg ptabs" id="pTabs">
+          <button data-p="filtros">Filtros</button>
+          <button data-p="analisis">Análisis</button>
+        </div>
+        <button class="icon" id="filtersToggle" aria-label="Plegar panel" title="Plegar / desplegar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+        </button>
+      </div>
+
+      <div class="panel-body" id="pFiltros">
+        <h4>Tema <button class="link" id="tAll">todos</button></h4>
+        <div class="chips" id="fTemas"></div>
+        <div class="study" id="study"></div>
+
+        <h4>Autores <button class="link" id="aAll">todos</button><button class="link" id="aNone">ninguno</button></h4>
+        <ul class="authors" id="fAutores"></ul>
+
+        <h4>Enlaces</h4>
+        <div class="ltypes" id="fTipos"></div>
+
+        <h4>Años</h4>
+        <div class="row">
+          <input type="number" id="fDesde" aria-label="Desde"> <span class="muted">a</span> <input type="number" id="fHasta" aria-label="Hasta">
+        </div>
+
+        <h4>Vista</h4>
+        <label class="check"><input type="checkbox" id="fLabels"> Todas las etiquetas</label>
+        <div class="legend-size">El <b>tamaño</b> es importancia × (6 − dominio). Grande = importante y aún no lo dominas.</div>
+      </div>
+
+      <div class="panel-body" id="pAnalisis" hidden>
+        <h4>Métrica</h4>
+        <div class="seg seg-full" id="aMetric">
+          <button data-m="btw">Intermediación</button>
+          <button data-m="deg">Grado</button>
+          <button data-m="ecc">Excentricidad</button>
+        </div>
+        <p class="legend-size" id="aExplain"></p>
+        <h4>Red</h4>
+        <select id="aRed" class="sel">
+          <option value="todas">Todas las relaciones</option>
+          <option value="choques">Solo choques (directos e indirectos)</option>
+        </select>
+        <h4>Ver en el grafo</h4>
+        <label class="check"><input type="checkbox" id="aSize"> Tamaño de nodo según la métrica</label>
+        <label class="check"><input type="checkbox" id="aHi"> Resaltar el top 10 y sus vecinos</label>
+        <h4 id="aTopTitle">Top</h4>
+        <ol class="rank" id="aList"></ol>
+        <p class="note" id="aNote"></p>
+      </div>
+    </aside>
+
+    <aside id="detail" class="panel right detail" hidden></aside>
+
+    <div class="timeline" id="timeline">
+      <button class="play" id="play" aria-label="Recorrer el tiempo" title="Recorrer el tiempo">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg>
+      </button>
+      <div class="track">
+        <div class="ticks" id="ticks"></div>
+        <div class="dots" id="tdots"></div>
+        <input type="range" id="year" step="1" aria-label="Año">
+      </div>
+      <div class="year" id="yearLbl">1900</div>
+      <select id="ventana" title="Resaltar solo lo cercano al año">
+        <option value="0">Todo visible</option>
+        <option value="10">± 10 años</option>
+        <option value="25">± 25 años</option>
+        <option value="50">± 50 años</option>
+      </select>
+    </div>
+
+    <div class="hint">
+      <kbd>←</kbd> <kbd>→</kbd> tiempo · <kbd>⇧</kbd>+<kbd>←</kbd> <kbd>→</kbd> autor · <kbd>/</kbd> buscar · <kbd>Esc</kbd> soltar<br>
+      arrastra para girar · rueda para acercar · clic derecho para desplazar
+    </div>
+  </section>
+
+  <!-- ===== TABLAS ===== -->
+  <section id="view-tablas" class="view" hidden>
+    <div class="tbl-wrap">
+      <div class="tbl-head">
+        <h1>Tablas</h1>
+        <div class="seg" id="tblTabs" style="display:flex">
+          <button data-t="conceptos">Conceptos</button>
+          <button data-t="enlaces">Enlaces</button>
+          <button data-t="autores">Autores</button>
+          <button data-t="etapas">Etapas</button>
+          <button data-t="temas">Temas</button>
+        </div>
+      </div>
+      <p class="tbl-sub" id="tblSub"></p>
+      <div class="tbl-bar">
+        <button class="btn primary" id="tAdd">+ Agregar</button>
+        <input type="search" id="tFilter" placeholder="Filtrar filas">
+        <span class="spacer"></span>
+        <span class="note" id="tNote"></span>
+        <button class="btn" id="tExportJs" title="Descarga un datos.js para reemplazar data/datos.js">Exportar datos.js</button>
+        <button class="btn" id="tExportJson">JSON</button>
+        <button class="btn" id="tImport">Importar</button>
+        <button class="btn" id="tReset" title="Vuelve a cargar data/datos.js y descarta los cambios hechos aquí">Restaurar archivo</button>
+        <input type="file" id="tFile" accept=".js,.json,application/json,text/javascript" hidden>
+      </div>
+      <div class="tbl-scroll"><table class="ed" id="tbl"></table></div>
+    </div>
+  </section>
+</main>
+
+<script src="vendor/grafo3d.min.js"></script>
+<script src="data/datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

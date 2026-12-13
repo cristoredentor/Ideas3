@@ -14,8 +14,8 @@
                  tipo: "choque directo" | "choque indirecto" | "afinidad" | "tema"
                  (los enlaces concepto → tema se crean solos a partir de conceptos[].temas)
 
-  Los conceptos y sus temas salen de tu lista de estudio. Importancia inicial: 3 si el concepto
-  aparece en 1 tema, 4 si aparece en 2 y 5 si aparece en 3 o más. Dominio inicial: 1.
+  Los conceptos y sus temas salen de tu lista de estudio. La importancia sale de las clases y lecturas:
+  5 imprescindible · 4 clave · 3 conocer · 2 si sobra tiempo · 1 casi no aparece en el material. Dominio inicial: 1.
   Revisa definiciones y años contra tus apuntes.
 */
 window.DATOS = {
@@ -192,7 +192,7 @@ window.DATOS = {
       "autor": "freud",
       "n": 1,
       "nombre": "Freud 1",
-      "obras": "Conferencias de introducción al psicoanálisis (1916–1917)"
+      "obras": "De guerra y muerte (1915), Conferencias de introducción al psicoanálisis (1916–1917)"
     },
     {
       "autor": "freud",
@@ -248,7 +248,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "Toda la humanidad y cada ciencia pasan por tres estadios: teológico, metafísico y positivo."
     },
@@ -332,7 +332,7 @@ window.DATOS = {
       "temas": [
         "libertad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Dogma crítico del espíritu metafísico (protestante y revolucionario). Útil para destruir, pero impide reconstruir un consenso."
     },
@@ -346,7 +346,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Actitud que busca lo real, lo útil, lo cierto, lo preciso y lo relativo, en lugar de lo absoluto."
     },
@@ -403,7 +403,7 @@ window.DATOS = {
         "progreso",
         "sociedad"
       ],
-      "importancia": 4,
+      "importancia": 3,
       "dominio": 1,
       "definicion": "Estudia las leyes del movimiento y el progreso de la sociedad: la ley de los tres estadios aplicada a la historia."
     },
@@ -417,7 +417,7 @@ window.DATOS = {
       "temas": [
         "unidad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Solidaridad entre las partes del sistema social: ningún fenómeno social puede entenderse aislado del todo."
     },
@@ -431,7 +431,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Lema positivista: «el amor por principio, el orden por base y el progreso por fin». El progreso es el desarrollo del orden."
     },
@@ -459,7 +459,7 @@ window.DATOS = {
       "temas": [
         "dios"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Religión positivista sin Dios, con culto, calendario y sacerdocio, para dar unidad moral a la sociedad."
     },
@@ -530,7 +530,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Gobierno positivo de la sociedad guiado por la sociología y la religión de la Humanidad."
     },
@@ -544,7 +544,7 @@ window.DATOS = {
       "temas": [
         "unidad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Meta de Comte: unificar ideas, sentimientos y actos en un solo sistema coherente centrado en la Humanidad."
     },
@@ -559,7 +559,7 @@ window.DATOS = {
         "progreso",
         "sociedad"
       ],
-      "importancia": 4,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Situación sin crecimiento de capital ni población. Mill la ve con buenos ojos: libera para el progreso moral y cultural."
     },
@@ -602,7 +602,7 @@ window.DATOS = {
         "individuo",
         "libertad"
       ],
-      "importancia": 4,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "El único fin por el que puede limitarse la libertad de alguien contra su voluntad es evitar daño a otros."
     },
@@ -630,7 +630,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "El libre desarrollo de la personalidad es uno de los elementos principales del bienestar y del progreso."
     },
@@ -687,7 +687,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Las acciones son correctas en la medida en que tienden a promover la felicidad, e incorrectas si producen lo contrario."
     },
@@ -715,7 +715,7 @@ window.DATOS = {
       "temas": [
         "hombre"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Los placeres intelectuales y morales valen más que los corporales: «mejor un Sócrates insatisfecho que un cerdo satisfecho»."
     },
@@ -730,7 +730,7 @@ window.DATOS = {
         "individuo",
         "hombre"
       ],
-      "importancia": 4,
+      "importancia": 3,
       "dominio": 1,
       "definicion": "Quienes han conocido ambos tipos de placer son quienes pueden decidir cuál es superior."
     },
@@ -759,7 +759,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "El hombre se realiza como especie transformando libre y conscientemente la naturaleza mediante el trabajo."
     },
@@ -787,7 +787,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Actividad práctica transformadora. «Los filósofos han interpretado el mundo; de lo que se trata es de transformarlo»."
     },
@@ -801,7 +801,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "La historia se explica por la producción material de la vida, no por las ideas."
     },
@@ -845,7 +845,7 @@ window.DATOS = {
         "progreso",
         "sociedad"
       ],
-      "importancia": 4,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "«La historia de toda sociedad hasta nuestros días es la historia de la lucha de clases». Es el motor de la historia."
     },
@@ -915,7 +915,7 @@ window.DATOS = {
       "temas": [
         "unidad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "La sociedad debe entenderse como un todo articulado en el que producción, distribución y consumo se determinan entre sí."
     },
@@ -971,7 +971,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "La estructura económica (base) condiciona la superestructura jurídica, política e ideológica."
     },
@@ -999,7 +999,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Célula del capitalismo: objeto producido para el cambio, con valor de uso y valor de cambio."
     },
@@ -1013,7 +1013,7 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Las relaciones sociales entre personas aparecen como relaciones entre cosas con valor propio."
     },
@@ -1028,7 +1028,7 @@ window.DATOS = {
         "occidente",
         "sociedad"
       ],
-      "importancia": 4,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "Diferencia entre el valor que produce el obrero y el salario que recibe. Origen de la ganancia."
     },
@@ -1056,7 +1056,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "Impulso de la forma, la medida, la individualidad y la bella apariencia (sueño)."
     },
@@ -1070,7 +1070,7 @@ window.DATOS = {
       "temas": [
         "vida"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "Impulso de la embriaguez, el exceso y la fusión con la vida, que rompe la individualidad."
     },
@@ -1112,7 +1112,7 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Racionalismo optimista que cree que la razón puede corregir el ser. Mata la tragedia y es signo de decadencia."
     },
@@ -1127,7 +1127,7 @@ window.DATOS = {
         "individuo",
         "libertad"
       ],
-      "importancia": 4,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Quien se libera de las tradiciones, la fe y la moral heredadas y piensa por sí mismo."
     },
@@ -1142,7 +1142,7 @@ window.DATOS = {
         "occidente",
         "dios"
       ],
-      "importancia": 4,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "«Dios ha muerto y nosotros lo hemos matado»: se derrumba el fundamento de los valores occidentales."
     },
@@ -1170,7 +1170,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "¿Querrías vivir tu vida una y otra vez, infinitas veces, igual? Es la prueba suprema de afirmación de la vida."
     },
@@ -1214,7 +1214,7 @@ window.DATOS = {
         "progreso",
         "hombre"
       ],
-      "importancia": 4,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "El hombre mediocre y satisfecho que solo busca comodidad: «hemos inventado la felicidad»."
     },
@@ -1228,7 +1228,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "El espíritu se vuelve camello (carga el deber), león (dice «yo quiero») y niño (crea valores nuevos)."
     },
@@ -1271,7 +1271,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "La exigencia incondicional de verdad es también una forma de moral y de voluntad de poder."
     },
@@ -1285,7 +1285,7 @@ window.DATOS = {
       "temas": [
         "libertad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Superar la oposición moral bien/mal en nombre de valores que afirmen la vida."
     },
@@ -1299,7 +1299,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Los nobles se valoran a sí mismos como «buenos» y llaman «malo» a lo bajo."
     },
@@ -1342,7 +1342,7 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "Venganza imaginaria de quienes no pueden actuar. Es creador de valores en la moral de esclavos."
     },
@@ -1384,7 +1384,7 @@ window.DATOS = {
       "temas": [
         "dios"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Médico y pastor del rebaño enfermo: cambia la dirección del resentimiento hacia la culpa."
     },
@@ -1398,7 +1398,7 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "Los valores supremos se desvalorizan: falta la meta y la respuesta al «¿para qué?»."
     },
@@ -1412,9 +1412,39 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Transvaloración de todos los valores: crear nuevos valores que afirmen la vida frente a la moral cristiana."
+    },
+    {
+      "id": "nietzsche_sabiduria_del_sileno",
+      "nombre": "sabiduría del Sileno",
+      "autor": "nietzsche",
+      "etapa": 0,
+      "libro": "El nacimiento de la tragedia",
+      "anio": 1872,
+      "temas": [
+        "vida",
+        "hombre"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "«Lo mejor es no haber nacido; lo segundo, morir pronto». Los griegos miraron ese horror y respondieron con el arte: la existencia solo se justifica como fenómeno estético."
+    },
+    {
+      "id": "nietzsche_culpa_como_deuda",
+      "nombre": "culpa como deuda (Schuld)",
+      "autor": "nietzsche",
+      "etapa": 0,
+      "libro": "La genealogía de la moral",
+      "anio": 1887,
+      "temas": [
+        "occidente",
+        "sociedad"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "La culpa no nace de la conciencia moral sino de la relación acreedor–deudor: quien no paga, paga con dolor. El sacerdote vuelve esa deuda hacia adentro como pecado."
     },
     {
       "id": "spencer_adaptacion",
@@ -1454,7 +1484,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Paso de lo homogéneo a lo heterogéneo: las partes se especializan en funciones distintas."
     },
@@ -1469,7 +1499,7 @@ window.DATOS = {
         "progreso",
         "unidad"
       ],
-      "importancia": 4,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Las partes diferenciadas se vuelven más interdependientes y forman un todo más coherente."
     },
@@ -1484,7 +1514,7 @@ window.DATOS = {
         "razon",
         "dios"
       ],
-      "importancia": 4,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "La realidad última que está detrás de los fenómenos no puede conocerse. Ahí se reconcilian ciencia y religión."
     },
@@ -1498,7 +1528,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Expresión de Spencer: sobreviven los mejor adaptados. Aplicada a la sociedad, rechaza ayudar a los débiles."
     },
@@ -1512,7 +1542,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "La sociedad es como un organismo: crece, se diferencia y se integra."
     },
@@ -1526,7 +1556,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Cooperación obligatoria, jerarquía y Estado fuerte, orientada a la guerra."
     },
@@ -1540,7 +1570,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Cooperación voluntaria, contrato y libertad individual. El progreso va de la militar a la industrial."
     },
@@ -1554,7 +1584,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "El individuo se realiza cumpliendo los deberes de su lugar en el organismo social."
     },
@@ -1568,7 +1598,7 @@ window.DATOS = {
       "temas": [
         "libertad"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Fin de la moral: «realízate como un todo infinito»."
     },
@@ -1582,7 +1612,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "La comunidad como todo vivo cuyos miembros son órganos con funciones; fuera de ella, el individuo es una abstracción."
     },
@@ -1596,7 +1626,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Las relaciones, el espacio, el tiempo y el yo son contradictorios y por tanto apariencia; la realidad es un todo."
     },
@@ -1611,7 +1641,7 @@ window.DATOS = {
         "dios",
         "unidad"
       ],
-      "importancia": 4,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "La realidad como experiencia única, armoniosa y que todo lo incluye."
     },
@@ -1625,7 +1655,7 @@ window.DATOS = {
       "temas": [
         "unidad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Solo hay una realidad: el Absoluto. La pluralidad pertenece al nivel de la apariencia."
     },
@@ -1639,7 +1669,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "La especialización creciente transforma el tipo de cohesión social: de mecánica a orgánica."
     },
@@ -1653,7 +1683,7 @@ window.DATOS = {
       "temas": [
         "unidad"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Lo que mantiene unida a la sociedad: hecho moral que se observa a través del derecho."
     },
@@ -1667,7 +1697,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Cohesión por semejanza en sociedades tradicionales, con conciencia colectiva fuerte y derecho represivo."
     },
@@ -1681,7 +1711,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Cohesión por interdependencia de funciones diferenciadas en sociedades modernas, con derecho restitutivo."
     },
@@ -1696,7 +1726,7 @@ window.DATOS = {
         "sociedad",
         "unidad"
       ],
-      "importancia": 4,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Conjunto de creencias y sentimientos comunes al promedio de los miembros de una sociedad."
     },
@@ -1711,7 +1741,7 @@ window.DATOS = {
         "razon",
         "sociedad"
       ],
-      "importancia": 4,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Formas de actuar, pensar y sentir exteriores al individuo y coercitivas. Deben tratarse «como cosas»."
     },
@@ -1726,7 +1756,7 @@ window.DATOS = {
         "individuo",
         "sociedad"
       ],
-      "importancia": 4,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Falta de normas que regulen los deseos: deseos ilimitados que generan frustración. Causa del suicidio anómico."
     },
@@ -1740,7 +1770,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "En la sociedad moderna, la persona humana se vuelve lo sagrado común."
     },
@@ -1754,7 +1784,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Ideas y categorías producidas por la sociedad que se imponen a los individuos."
     },
@@ -1768,7 +1798,7 @@ window.DATOS = {
       "temas": [
         "dios"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "La religión divide el mundo en lo sagrado (separado, prohibido) y lo profano (lo ordinario)."
     },
@@ -1782,7 +1812,7 @@ window.DATOS = {
       "temas": [
         "dios"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Exaltación de la reunión ritual en la que nace y se renueva lo sagrado: la sociedad se siente a sí misma."
     },
@@ -1797,7 +1827,7 @@ window.DATOS = {
         "individuo",
         "hombre"
       ],
-      "importancia": 4,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "El hombre es doble: un ser individual (cuerpo, apetitos) y un ser social (moral, razón)."
     },
@@ -1811,7 +1841,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "La mayor parte de la vida psíquica no es consciente. «El yo no es amo en su propia casa»."
     },
@@ -1896,7 +1926,7 @@ window.DATOS = {
         "vida",
         "unidad"
       ],
-      "importancia": 4,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "Pulsión de vida: tiende a unir, conservar y formar unidades cada vez mayores."
     },
@@ -1911,7 +1941,7 @@ window.DATOS = {
         "vida",
         "sociedad"
       ],
-      "importancia": 4,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "Pulsión de muerte: tiende a la destrucción y a volver a lo inorgánico; hacia fuera es agresividad."
     },
@@ -1925,7 +1955,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Instancia de las pulsiones, inconsciente, regida por el principio de placer."
     },
@@ -1953,7 +1983,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Conciencia moral interiorizada, heredera de la autoridad de los padres."
     },
@@ -1967,7 +1997,7 @@ window.DATOS = {
       "temas": [
         "dios"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "La religión es una ilusión: una creencia motivada por el deseo infantil de un padre protector."
     },
@@ -1981,7 +2011,7 @@ window.DATOS = {
       "temas": [
         "dios"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Sensación de unión ilimitada con el todo. Freud la explica como resto del yo infantil, no como fuente de la religión."
     },
@@ -1995,7 +2025,7 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "La cultura exige reprimir las pulsiones sexuales y agresivas, y eso produce infelicidad."
     },
@@ -2009,7 +2039,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "La cultura se edifica sobre la renuncia a la satisfacción de las pulsiones."
     },
@@ -2023,7 +2053,7 @@ window.DATOS = {
       "temas": [
         "hombre"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "«El hombre es un lobo para el hombre»: la agresividad es una inclinación innata."
     },
@@ -2051,7 +2081,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Precio del progreso cultural: la agresión vuelta hacia dentro por el superyó."
     },
@@ -2065,9 +2095,114 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Exigencias éticas de una época, impuestas como el superyó individual."
+    },
+    {
+      "id": "freud_neurosis",
+      "nombre": "neurosis",
+      "autor": "freud",
+      "etapa": 1,
+      "libro": "Conferencias de introducción al psicoanálisis",
+      "anio": 1917,
+      "temas": [
+        "occidente",
+        "individuo"
+      ],
+      "importancia": 5,
+      "dominio": 1,
+      "definicion": "Conflicto entre el yo y lo reprimido que sale como síntoma. En clase: Occidente es una forma de vida neurotizante porque exige renuncia pulsional constante."
+    },
+    {
+      "id": "freud_represion",
+      "nombre": "represión",
+      "autor": "freud",
+      "etapa": 2,
+      "libro": "El yo y el ello",
+      "anio": 1923,
+      "temas": [
+        "individuo"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "Esfuerzo que mantiene un contenido fuera de la conciencia. Lo reprimido no desaparece: vuelve en sueños, lapsus y síntomas."
+    },
+    {
+      "id": "freud_complejo_de_edipo",
+      "nombre": "complejo de Edipo",
+      "autor": "freud",
+      "etapa": 1,
+      "libro": "Conferencias de introducción al psicoanálisis",
+      "anio": 1917,
+      "temas": [
+        "individuo",
+        "hombre"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "Amor al progenitor de un sexo y rivalidad con el otro. Si no se resuelve es la raíz de la neurosis; al resolverse deja como heredero al superyó."
+    },
+    {
+      "id": "freud_principio_de_placer",
+      "nombre": "principio de placer",
+      "autor": "freud",
+      "etapa": 2,
+      "libro": "El malestar en la cultura",
+      "anio": 1930,
+      "temas": [
+        "vida",
+        "hombre"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "Meta que rige la psique: buscar placer y evitar dolor. La felicidad plena es imposible porque el placer solo se siente como contraste."
+    },
+    {
+      "id": "freud_fuentes_del_sufrimiento",
+      "nombre": "tres fuentes del sufrimiento",
+      "autor": "freud",
+      "etapa": 2,
+      "libro": "El malestar en la cultura",
+      "anio": 1930,
+      "temas": [
+        "vida",
+        "sociedad"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "La naturaleza, el propio cuerpo y los vínculos con los demás. El yo se defiende con aislamiento, intoxicación, sublimación o delirio colectivo (religión)."
+    },
+    {
+      "id": "freud_hipocresia_cultural",
+      "nombre": "hipócrita de la cultura",
+      "autor": "freud",
+      "etapa": 1,
+      "libro": "De guerra y muerte",
+      "anio": 1915,
+      "temas": [
+        "progreso",
+        "occidente",
+        "sociedad"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "Obedece la moral por conveniencia o miedo, no por transformación interior. Cuando el Estado suspende las prohibiciones en la guerra, sus pulsiones salen."
+    },
+    {
+      "id": "freud_actitud_ante_la_muerte",
+      "nombre": "actitud ante la muerte",
+      "autor": "freud",
+      "etapa": 1,
+      "libro": "De guerra y muerte",
+      "anio": 1915,
+      "temas": [
+        "vida",
+        "dios"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "Nadie cree en su propia muerte: en el inconsciente somos inmortales. «Si quieres soportar la vida, prepárate para la muerte»."
     },
     {
       "id": "weber_beruf",
@@ -2079,7 +2214,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Profesión como vocación: Lutero da al trabajo mundano un sentido religioso."
     },
@@ -2093,7 +2228,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Disciplina metódica de la vida en el mundo (trabajo, ahorro), no en el monasterio."
     },
@@ -2107,7 +2242,7 @@ window.DATOS = {
       "temas": [
         "dios"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Doctrina calvinista: Dios ya eligió a los salvados. El éxito en el trabajo se vuelve signo de elección."
     },
@@ -2121,7 +2256,7 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "El capitalismo racionalizado, ya sin su espíritu religioso, encierra a los individuos."
     },
@@ -2135,7 +2270,7 @@ window.DATOS = {
       "temas": [
         "hombre"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "«Especialistas sin espíritu, hedonistas sin corazón»: el tipo humano de la jaula de hierro."
     },
@@ -2149,7 +2284,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Proceso propio de Occidente: cálculo, método y eficiencia se extienden a todos los ámbitos."
     },
@@ -2163,7 +2298,7 @@ window.DATOS = {
       "temas": [
         "unidad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Economía, política, estética, erótica e intelecto se separan de la religión y siguen su propia lógica."
     },
@@ -2178,7 +2313,7 @@ window.DATOS = {
         "progreso",
         "dios"
       ],
-      "importancia": 4,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Ya no hay poderes mágicos: todo se puede dominar por el cálculo, pero el mundo pierde sentido."
     },
@@ -2192,7 +2327,7 @@ window.DATOS = {
       "temas": [
         "libertad"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Los valores últimos chocan como dioses en guerra y la ciencia no puede decidir entre ellos."
     },
@@ -2206,7 +2341,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Acción que elige los medios más eficaces para un fin calculado."
     },
@@ -2220,7 +2355,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Acción por convicción en el valor propio de algo, sin importar las consecuencias."
     },
@@ -2234,7 +2369,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Acción cuyo sentido subjetivo se refiere a la conducta de otros. Es el objeto de la sociología comprensiva."
     },
@@ -2248,7 +2383,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Probabilidad de ser obedecido. Tres tipos legítimos: tradicional, carismática y legal-racional."
     },
@@ -2262,9 +2397,24 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Forma más racional y eficiente de dominación legal: reglas, jerarquía, expertos."
+    },
+    {
+      "id": "weber_reificacion",
+      "nombre": "reificación (cosificación)",
+      "autor": "weber",
+      "etapa": 0,
+      "libro": "Weber leído por Picó, Modernidad y postmodernidad",
+      "anio": 1905,
+      "temas": [
+        "occidente",
+        "individuo"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "La razón instrumental trata a las personas como objetos administrables («capital humano»). Ejemplo extremo de clase: la burocratización del asesinato en los campos nazis."
     },
     {
       "id": "bergson_duracion",
@@ -2277,7 +2427,7 @@ window.DATOS = {
         "individuo",
         "vida"
       ],
-      "importancia": 4,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "Tiempo vivido: flujo cualitativo e indivisible, distinto del tiempo espacializado de la ciencia."
     },
@@ -2305,7 +2455,7 @@ window.DATOS = {
       "temas": [
         "libertad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Acto que brota de la personalidad entera en la duración. La libertad se vive, no se demuestra."
     },
@@ -2334,7 +2484,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "Facultad de fabricar herramientas; divide lo real en cosas estables y no comprende la vida."
     },
@@ -2363,7 +2513,7 @@ window.DATOS = {
         "razon",
         "hombre"
       ],
-      "importancia": 4,
+      "importancia": 3,
       "dominio": 1,
       "definicion": "El hombre se define más como fabricante de herramientas que como homo sapiens."
     },
@@ -2377,7 +2527,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "La evolución es creación continua de formas nuevas e imprevisibles, ni mecanismo ni plan."
     },
@@ -2393,7 +2543,7 @@ window.DATOS = {
         "vida",
         "unidad"
       ],
-      "importancia": 5,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Impulso vital: corriente de vida que se divide en direcciones divergentes al crear las especies."
     },
@@ -2422,7 +2572,7 @@ window.DATOS = {
         "libertad",
         "sociedad"
       ],
-      "importancia": 4,
+      "importancia": 3,
       "dominio": 1,
       "definicion": "Ideal que abarca a toda la humanidad, impulsado por el amor de los místicos."
     },
@@ -2436,7 +2586,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Presión social del hábito (moral cerrada) frente a la aspiración de los grandes hombres (moral abierta)."
     },
@@ -2478,7 +2628,7 @@ window.DATOS = {
       "temas": [
         "dios"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Facultad de crear ficciones (dioses, mitos) que protegen al grupo."
     },
@@ -2492,7 +2642,7 @@ window.DATOS = {
       "temas": [
         "dios"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Coincidencia parcial con el impulso vital; el místico completo actúa y ama a toda la humanidad."
     },
@@ -2506,9 +2656,25 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "La técnica ha agrandado el cuerpo humano, que pide un «suplemento de alma»: la mecánica necesita una mística."
+    },
+    {
+      "id": "bergson_mecanicismo_y_finalismo",
+      "nombre": "crítica al mecanicismo y al finalismo",
+      "autor": "bergson",
+      "etapa": 1,
+      "libro": "La evolución creadora",
+      "anio": 1907,
+      "temas": [
+        "progreso",
+        "vida",
+        "razon"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "Ambos suponen que todo está dado: uno por causas pasadas, otro por una meta fijada. Para Bergson la vida es novedad imprevisible."
     },
     {
       "id": "wittgenstein_figura_logica",
@@ -2520,7 +2686,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "La proposición es una figura de la realidad: comparte con el hecho su forma lógica."
     },
@@ -2534,7 +2700,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Combinación de objetos. El mundo es la totalidad de los hechos, no de las cosas."
     },
@@ -2578,7 +2744,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "El sujeto no pertenece al mundo: es un límite del mundo, como el ojo respecto del campo visual."
     },
@@ -2606,7 +2772,7 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "La mayoría de las preguntas filosóficas no son falsas sino sinsentidos que surgen de malentender la lógica del lenguaje."
     },
@@ -2621,7 +2787,7 @@ window.DATOS = {
         "razon",
         "sociedad"
       ],
-      "importancia": 4,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "El lenguaje es una multiplicidad de prácticas con reglas propias (ordenar, describir, bromear...)."
     },
@@ -2666,7 +2832,7 @@ window.DATOS = {
         "vida",
         "sociedad"
       ],
-      "importancia": 5,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Imaginar un lenguaje es imaginar una forma de vida. Las prácticas compartidas son lo dado."
     },
@@ -2694,7 +2860,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Un lenguaje que solo yo pudiera entender es imposible: el significado requiere criterios públicos."
     },
@@ -2713,6 +2879,21 @@ window.DATOS = {
       "definicion": "«La filosofía es una lucha contra el embrujo de nuestro entendimiento por medio del lenguaje»."
     },
     {
+      "id": "wittgenstein_significado_como_uso",
+      "nombre": "significado como uso",
+      "autor": "wittgenstein",
+      "etapa": 2,
+      "libro": "Investigaciones filosóficas",
+      "anio": 1953,
+      "temas": [
+        "razon",
+        "sociedad"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "El significado de una palabra es su uso en un juego de lenguaje, no el objeto que nombra (contra el modelo de san Agustín). Las palabras son como herramientas."
+    },
+    {
       "id": "heidegger_sentido_del_ser",
       "nombre": "sentido del ser",
       "autor": "heidegger",
@@ -2722,7 +2903,7 @@ window.DATOS = {
       "temas": [
         "unidad"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "La pregunta fundamental de la filosofía, olvidada por la tradición: ¿qué significa «ser»?"
     },
@@ -2736,7 +2917,7 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Distinción entre el ser y el ente. El ser no es un ente más."
     },
@@ -2750,7 +2931,7 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "La metafísica occidental ha pensado el ente y olvidado el ser mismo."
     },
@@ -2778,7 +2959,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Verdad como desocultamiento, no como adecuación entre juicio y cosa."
     },
@@ -2793,7 +2974,7 @@ window.DATOS = {
         "individuo",
         "hombre"
       ],
-      "importancia": 4,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "El ser humano como el ente al que en su ser le va su propio ser y que comprende el ser."
     },
@@ -2821,7 +3002,7 @@ window.DATOS = {
       "temas": [
         "hombre"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "El Dasein no es un sujeto frente a objetos: siempre está en un mundo de significados."
     },
@@ -2835,7 +3016,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "El Dasein es siempre con otros. El mundo es un mundo compartido."
     },
@@ -2864,7 +3045,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Existir eligiéndose a sí mismo (propio) o perdido en el «uno» (impropio)."
     },
@@ -2892,7 +3073,7 @@ window.DATOS = {
       "temas": [
         "vida"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Absorción del Dasein en el mundo y en el «uno»: habladuría, curiosidad, ambigüedad."
     },
@@ -2920,7 +3101,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Erschlossenheit: el Dasein es su apertura (encontrarse, comprender, habla)."
     },
@@ -2991,7 +3172,7 @@ window.DATOS = {
       "temas": [
         "vida"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "La muerte es la posibilidad más propia e insuperable. Asumirla abre la existencia propia."
     },
@@ -3019,7 +3200,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "El sentido de la cura: el Dasein es temporal (futuro, haber sido, presente)."
     },
@@ -3061,7 +3242,7 @@ window.DATOS = {
       "temas": [
         "hombre"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Estar fuera de sí, en el claro del ser: así se define el hombre, no como animal racional."
     },
@@ -3089,7 +3270,7 @@ window.DATOS = {
       "temas": [
         "dios"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Dimensión que solo se abre al pensar la verdad del ser; condición para que la palabra «Dios» tenga sentido."
     },
@@ -3104,9 +3285,40 @@ window.DATOS = {
         "occidente",
         "dios"
       ],
-      "importancia": 4,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "La metafísica piensa el ser como fundamento supremo, como Dios causa sui."
+    },
+    {
+      "id": "heidegger_angustia",
+      "nombre": "angustia",
+      "autor": "heidegger",
+      "etapa": 1,
+      "libro": "Ser y tiempo",
+      "anio": 1927,
+      "temas": [
+        "vida",
+        "libertad",
+        "individuo"
+      ],
+      "importancia": 5,
+      "dominio": 1,
+      "definicion": "No tiene objeto, a diferencia del temor: revela el ser en el mundo y las propias posibilidades. En clase: «si no está angustiado, está viviendo una vida inauténtica»."
+    },
+    {
+      "id": "heidegger_util_a_la_mano",
+      "nombre": "útil / ser a la mano",
+      "autor": "heidegger",
+      "etapa": 1,
+      "libro": "Ser y tiempo",
+      "anio": 1927,
+      "temas": [
+        "occidente",
+        "razon"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "El útil solo es por referencia a otros (el martillo). Crítica a Occidente según la clase: acabamos tratando a las personas, y a nosotros mismos, como útiles."
     },
     {
       "id": "gehlen_ser_carente",
@@ -3119,7 +3331,7 @@ window.DATOS = {
         "vida",
         "hombre"
       ],
-      "importancia": 4,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "El hombre carece de instintos especializados y de órganos adaptados. Para sobrevivir debe crear cultura."
     },
@@ -3133,7 +3345,7 @@ window.DATOS = {
       "temas": [
         "hombre"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Sin un medio fijo, el hombre está expuesto a un exceso de estímulos y debe orientarse por sí mismo."
     },
@@ -3147,7 +3359,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Hábitos e instituciones descargan al hombre de decidir todo y liberan energía para tareas superiores."
     },
@@ -3161,7 +3373,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Sustituyen a los instintos: estabilizan la conducta. Su erosión moderna sobrecarga al individuo."
     },
@@ -3175,7 +3387,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Las posibilidades culturales básicas ya están dadas; solo se combinan. Ya no surgen novedades de fondo."
     },
@@ -3190,7 +3402,7 @@ window.DATOS = {
         "progreso",
         "occidente"
       ],
-      "importancia": 4,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Época sin grandes ideas nuevas ni metas históricas, en un estado estable de variación sin novedad."
     },
@@ -3204,7 +3416,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Economía de servicios en la que el conocimiento teórico es el principio axial."
     },
@@ -3218,7 +3430,7 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "El capitalismo produce una cultura hedonista que destruye la ética del trabajo que lo hizo posible."
     },
@@ -3232,7 +3444,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "La sociedad tiene tres esferas: tecnoeconómica (eficiencia), política (igualdad) y cultura (autorrealización)."
     },
@@ -3247,7 +3459,7 @@ window.DATOS = {
         "occidente",
         "unidad"
       ],
-      "importancia": 4,
+      "importancia": 3,
       "dominio": 1,
       "definicion": "Las tres esferas siguen principios opuestos y ya no forman una unidad."
     },
@@ -3261,7 +3473,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Con el crédito y el consumo masivo, el placer sustituye al ascetismo protestante."
     },
@@ -3275,7 +3487,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Absorben toda la información sin responder ni representarse: un agujero negro de lo social."
     },
@@ -3289,7 +3501,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Las masas no hablan; las encuestas y los medios solo producen simulaciones de su opinión."
     },
@@ -3303,7 +3515,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Lo social, como relación y representación, desaparece en las masas."
     },
@@ -3318,7 +3530,7 @@ window.DATOS = {
         "sociedad",
         "unidad"
       ],
-      "importancia": 4,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Colapso de las distinciones (medio/mensaje, real/representado, social/masa) por saturación."
     },
@@ -3332,7 +3544,7 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Copia sin original: un signo que ya no remite a ninguna realidad."
     },
@@ -3346,7 +3558,7 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Generación por modelos de un real sin origen ni realidad; borra la diferencia entre verdadero y falso."
     },
@@ -3360,7 +3572,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "Lo real producido por modelos, más real que lo real (Disneylandia, los medios)."
     },
@@ -3374,7 +3586,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "Estado del saber en las sociedades más desarrolladas, tras la crisis de los relatos de legitimación."
     },
@@ -3389,7 +3601,7 @@ window.DATOS = {
         "progreso",
         "occidente"
       ],
-      "importancia": 4,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "Grandes relatos que legitimaban el saber (emancipación, Espíritu). Lo posmoderno es la incredulidad ante ellos."
     },
@@ -3403,7 +3615,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Saber tradicional que se legitima al ser contado; distinto del saber científico."
     },
@@ -3459,7 +3671,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "El vínculo social está hecho de juegos de lenguaje heterogéneos."
     },
@@ -3473,7 +3685,7 @@ window.DATOS = {
       "temas": [
         "individuo"
       ],
-      "importancia": 3,
+      "importancia": 1,
       "dominio": 1,
       "definicion": "El individuo no está aislado: es un punto por el que pasan mensajes de distinta naturaleza."
     },
@@ -3515,7 +3727,7 @@ window.DATOS = {
       "temas": [
         "sociedad"
       ],
-      "importancia": 3,
+      "importancia": 2,
       "dominio": 1,
       "definicion": "Espacio donde los ciudadanos discuten libremente asuntos de interés común y forman opinión."
     },
@@ -3543,7 +3755,7 @@ window.DATOS = {
       "temas": [
         "progreso"
       ],
-      "importancia": 3,
+      "importancia": 4,
       "dominio": 1,
       "definicion": "No hay que abandonar la Ilustración sino completarla corrigiendo sus patologías."
     },
@@ -3557,7 +3769,7 @@ window.DATOS = {
       "temas": [
         "razon"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "Razón orientada al entendimiento entre sujetos que se dan razones."
     },
@@ -3585,7 +3797,7 @@ window.DATOS = {
       "temas": [
         "occidente"
       ],
-      "importancia": 3,
+      "importancia": 5,
       "dominio": 1,
       "definicion": "Razón orientada al éxito y al control de medios; Habermas critica que se tome por la razón entera."
     },
@@ -3659,6 +3871,22 @@ window.DATOS = {
       "importancia": 4,
       "dominio": 1,
       "definicion": "La sociedad se libera del control religioso; con la autonomía del mercado y de la ciudad nace la modernidad occidental."
+    },
+    {
+      "id": "pellicani_autocontradiccion_de_la_ilustracion",
+      "nombre": "autocontradicción de la Ilustración",
+      "autor": "pellicani",
+      "etapa": 0,
+      "libro": "Pellicani leído por Picó, Modernidad y postmodernidad",
+      "anio": 1988,
+      "temas": [
+        "razon",
+        "occidente",
+        "dios"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "Al someter todo a la crítica racional, la Ilustración disuelve también lo «sagrado»: los principios intocables que la democracia necesita para sostenerse."
     }
   ],
   "enlaces": [
@@ -5019,6 +5247,188 @@ window.DATOS = {
       "tipo": "choque indirecto",
       "fuerza": 1,
       "explicacion": "La totalidad social ya no se articula: implota."
+    },
+    {
+      "origen": "nietzsche_sabiduria_del_sileno",
+      "destino": "nietzsche_socratismo",
+      "tipo": "choque directo",
+      "fuerza": 3,
+      "explicacion": "Aceptar el horror de existir y justificarlo con arte frente a creer que la razón lo corrige todo."
+    },
+    {
+      "origen": "nietzsche_sabiduria_del_sileno",
+      "destino": "freud_fuentes_del_sufrimiento",
+      "tipo": "afinidad",
+      "fuerza": 2,
+      "explicacion": "Los dos parten de que el sufrimiento es parte de la existencia y no un accidente corregible."
+    },
+    {
+      "origen": "nietzsche_culpa_como_deuda",
+      "destino": "freud_sentimiento_de_culpa",
+      "tipo": "afinidad",
+      "fuerza": 3,
+      "explicacion": "En ambos la culpa tiene un origen no moral: agresión o crueldad vuelta hacia adentro."
+    },
+    {
+      "origen": "nietzsche_culpa_como_deuda",
+      "destino": "nietzsche_sacerdote_ascetico",
+      "tipo": "afinidad",
+      "fuerza": 2,
+      "explicacion": "El sacerdote convierte la deuda en pecado: «tú eres el culpable de tu dolor»."
+    },
+    {
+      "origen": "freud_neurosis",
+      "destino": "nietzsche_socratismo",
+      "tipo": "afinidad",
+      "fuerza": 2,
+      "explicacion": "Dos diagnósticos de Occidente enfermo por negar lo instintivo."
+    },
+    {
+      "origen": "freud_neurosis",
+      "destino": "freud_complejo_de_edipo",
+      "tipo": "afinidad",
+      "fuerza": 3,
+      "explicacion": "El Edipo no resuelto es la causa principal de la neurosis."
+    },
+    {
+      "origen": "freud_represion",
+      "destino": "freud_inconsciente",
+      "tipo": "afinidad",
+      "fuerza": 3,
+      "explicacion": "Lo reprimido es el modelo de lo inconsciente."
+    },
+    {
+      "origen": "freud_complejo_de_edipo",
+      "destino": "freud_superyo",
+      "tipo": "afinidad",
+      "fuerza": 3,
+      "explicacion": "El superyó es el heredero del complejo de Edipo."
+    },
+    {
+      "origen": "freud_principio_de_placer",
+      "destino": "mill_principio_de_mayor_felicidad",
+      "tipo": "choque directo",
+      "fuerza": 2,
+      "explicacion": "Para Mill la felicidad es un fin alcanzable y moral; para Freud es un programa irrealizable."
+    },
+    {
+      "origen": "freud_principio_de_placer",
+      "destino": "freud_renuncia_pulsional",
+      "tipo": "choque directo",
+      "fuerza": 3,
+      "explicacion": "El individuo quiere satisfacción; la cultura exige renuncia."
+    },
+    {
+      "origen": "freud_fuentes_del_sufrimiento",
+      "destino": "freud_malestar_en_la_cultura",
+      "tipo": "afinidad",
+      "fuerza": 3,
+      "explicacion": "La tercera fuente, los vínculos sociales, abre el problema del malestar."
+    },
+    {
+      "origen": "freud_hipocresia_cultural",
+      "destino": "comte_altruismo",
+      "tipo": "choque directo",
+      "fuerza": 2,
+      "explicacion": "Comte confía en que el sentimiento social progrese; Freud ve mucha obediencia por conveniencia."
+    },
+    {
+      "origen": "freud_hipocresia_cultural",
+      "destino": "comte_orden_y_progreso",
+      "tipo": "choque directo",
+      "fuerza": 3,
+      "explicacion": "La guerra de 1914 muestra lo frágil que era el progreso moral de Europa."
+    },
+    {
+      "origen": "freud_actitud_ante_la_muerte",
+      "destino": "heidegger_ser_para_la_muerte",
+      "tipo": "afinidad",
+      "fuerza": 3,
+      "explicacion": "Los dos ven que huimos de la propia muerte. Freud lo explica por el inconsciente; Heidegger, como estructura de la existencia."
+    },
+    {
+      "origen": "weber_reificacion",
+      "destino": "marx_fetichismo_de_la_mercancia",
+      "tipo": "afinidad",
+      "fuerza": 3,
+      "explicacion": "Relaciones entre personas que se presentan como cosas o mecanismos impersonales."
+    },
+    {
+      "origen": "weber_reificacion",
+      "destino": "habermas_razon_instrumental",
+      "tipo": "afinidad",
+      "fuerza": 3,
+      "explicacion": "Cosificar es lo que pasa cuando la razón se reduce a cálculo y control."
+    },
+    {
+      "origen": "weber_reificacion",
+      "destino": "heidegger_util_a_la_mano",
+      "tipo": "afinidad",
+      "fuerza": 2,
+      "explicacion": "Personas tratadas como objetos administrables o como útiles."
+    },
+    {
+      "origen": "bergson_mecanicismo_y_finalismo",
+      "destino": "spencer_evolucion",
+      "tipo": "choque directo",
+      "fuerza": 3,
+      "explicacion": "Bergson acusa a Spencer de recomponer la evolución con trozos ya evolucionados."
+    },
+    {
+      "origen": "bergson_mecanicismo_y_finalismo",
+      "destino": "comte_leyes_invariables",
+      "tipo": "choque directo",
+      "fuerza": 2,
+      "explicacion": "«Ver para prever» frente a la novedad imprevisible de la vida."
+    },
+    {
+      "origen": "wittgenstein_significado_como_uso",
+      "destino": "wittgenstein_figura_logica",
+      "tipo": "choque directo",
+      "fuerza": 3,
+      "explicacion": "Segundo Wittgenstein contra el primero: usar frente a representar."
+    },
+    {
+      "origen": "wittgenstein_significado_como_uso",
+      "destino": "wittgenstein_juegos_de_lenguaje",
+      "tipo": "afinidad",
+      "fuerza": 3,
+      "explicacion": "El uso solo existe dentro de un juego de lenguaje."
+    },
+    {
+      "origen": "heidegger_angustia",
+      "destino": "heidegger_das_man",
+      "tipo": "choque directo",
+      "fuerza": 3,
+      "explicacion": "La angustia saca al Dasein de la tranquilidad del «uno»."
+    },
+    {
+      "origen": "heidegger_angustia",
+      "destino": "freud_neurosis",
+      "tipo": "choque indirecto",
+      "fuerza": 2,
+      "explicacion": "En Freud la angustia es síntoma; en Heidegger revela la existencia y «es algo bueno»."
+    },
+    {
+      "origen": "heidegger_util_a_la_mano",
+      "destino": "mill_principio_de_utilidad",
+      "tipo": "choque indirecto",
+      "fuerza": 2,
+      "explicacion": "Medir todo por su utilidad es, para Heidegger, tratar como útil lo que es en sí."
+    },
+    {
+      "origen": "pellicani_autocontradiccion_de_la_ilustracion",
+      "destino": "habermas_proyecto_inacabado_de_la_modernidad",
+      "tipo": "choque directo",
+      "fuerza": 3,
+      "explicacion": "La crítica racional destruye sus propias bases frente a completar la Ilustración con más razón comunicativa."
+    },
+    {
+      "origen": "pellicani_autocontradiccion_de_la_ilustracion",
+      "destino": "nietzsche_muerte_de_dios",
+      "tipo": "afinidad",
+      "fuerza": 2,
+      "explicacion": "Qué queda cuando nada es intocable."
     }
   ]
 };
