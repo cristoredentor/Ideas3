@@ -78,6 +78,26 @@ window.DATOS = {
       "color": "#4f8fe0"
     },
     {
+      "id": "tocqueville",
+      "nombre": "Tocqueville",
+      "color": "#c9a27e"
+    },
+    {
+      "id": "leroux",
+      "nombre": "Leroux",
+      "color": "#ff8a9b"
+    },
+    {
+      "id": "proudhon",
+      "nombre": "Proudhon",
+      "color": "#b33951"
+    },
+    {
+      "id": "renan",
+      "nombre": "Renan",
+      "color": "#6d8fa3"
+    },
+    {
       "id": "mill",
       "nombre": "Mill",
       "color": "#f2b134"
@@ -235,6 +255,18 @@ window.DATOS = {
       "n": 2,
       "nombre": "Heidegger 2",
       "obras": "Carta sobre el humanismo (1947), Identidad y diferencia (1957)"
+    },
+    {
+      "autor": "renan",
+      "n": 1,
+      "nombre": "Renan 1",
+      "obras": "El porvenir de la ciencia (escrito en 1848–1849)"
+    },
+    {
+      "autor": "renan",
+      "n": 2,
+      "nombre": "Renan 2",
+      "obras": "Diálogos filosóficos (escritos en 1871), prefacio de El porvenir de la ciencia (1890)"
     }
   ],
   "conceptos": [
@@ -3887,6 +3919,263 @@ window.DATOS = {
       "importancia": 4,
       "dominio": 1,
       "definicion": "Al someter todo a la crítica racional, la Ilustración disuelve también lo «sagrado»: los principios intocables que la democracia necesita para sostenerse."
+    },
+    {
+      "id": "tocqueville_igualdad_de_condiciones",
+      "nombre": "igualdad de condiciones",
+      "autor": "tocqueville",
+      "etapa": 0,
+      "libro": "La democracia en América",
+      "anio": 1835,
+      "temas": [
+        "progreso",
+        "sociedad"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "Hecho del que dependen todos los demás en Estados Unidos: pierden peso los privilegios de nacimiento. Según Bury, para Tocqueville es la meta hacia la que avanza la humanidad."
+    },
+    {
+      "id": "tocqueville_progreso_providencial",
+      "nombre": "progreso providencial",
+      "autor": "tocqueville",
+      "etapa": 0,
+      "libro": "La democracia en América",
+      "anio": 1835,
+      "temas": [
+        "progreso",
+        "dios"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "El avance de la igualdad es un «hecho providencial»: universal, permanente y fuera del poder humano. Bury ve ahí un fatalismo: la historia se mueve como un reloj y nadie puede detenerla."
+    },
+    {
+      "id": "tocqueville_tirania_de_la_mayoria",
+      "nombre": "tiranía de la mayoría",
+      "autor": "tocqueville",
+      "etapa": 0,
+      "libro": "La democracia en América",
+      "anio": 1835,
+      "temas": [
+        "libertad",
+        "sociedad"
+      ],
+      "importancia": 3,
+      "dominio": 1,
+      "definicion": "La igualdad no trae por sí sola la libertad: puede convivir con la opresión de la mayoría y la centralización del poder. La tarea política es proteger la libertad dentro de la igualdad."
+    },
+    {
+      "id": "leroux_progreso_hacia_la_igualdad",
+      "nombre": "progreso hacia la igualdad",
+      "autor": "leroux",
+      "etapa": 0,
+      "libro": "De la humanidad",
+      "anio": 1840,
+      "temas": [
+        "progreso",
+        "sociedad"
+      ],
+      "importancia": 3,
+      "dominio": 1,
+      "definicion": "El progreso se mide por el acercamiento a la igualdad: las castas y las clases se van disolviendo. «Hoy, hombre es sinónimo de igual»."
+    },
+    {
+      "id": "leroux_palanca_del_progreso",
+      "nombre": "el progreso como palanca",
+      "autor": "leroux",
+      "etapa": 0,
+      "libro": "De la humanidad",
+      "anio": 1840,
+      "temas": [
+        "progreso",
+        "hombre"
+      ],
+      "importancia": 2,
+      "dominio": 1,
+      "definicion": "Para llegar a la ciudad futura, el hombre es la fuerza, la idea de progreso es la palanca y la solidaridad humana es el punto de apoyo."
+    },
+    {
+      "id": "leroux_solidaridad_humana",
+      "nombre": "solidaridad humana",
+      "autor": "leroux",
+      "etapa": 0,
+      "libro": "De la humanidad",
+      "anio": 1840,
+      "temas": [
+        "progreso",
+        "unidad"
+      ],
+      "importancia": 2,
+      "dominio": 1,
+      "definicion": "Lazo místico, no solo moral, entre todas las generaciones: no somos únicamente hijos de las pasadas, somos ellas mismas que han vuelto a nacer."
+    },
+    {
+      "id": "leroux_palingenesia",
+      "nombre": "palingenesia",
+      "autor": "leroux",
+      "etapa": 0,
+      "libro": "De la humanidad",
+      "anio": 1840,
+      "temas": [
+        "progreso",
+        "vida"
+      ],
+      "importancia": 2,
+      "dominio": 1,
+      "definicion": "Renacimiento de las generaciones pasadas en las presentes. Resuelve una injusticia del progreso: quienes se sacrifican por el futuro volverán a nacer para disfrutarlo."
+    },
+    {
+      "id": "proudhon_justicia_como_igualdad",
+      "nombre": "justicia como igualdad",
+      "autor": "proudhon",
+      "etapa": 0,
+      "libro": "¿Qué es la propiedad?",
+      "anio": 1840,
+      "temas": [
+        "progreso",
+        "sociedad"
+      ],
+      "importancia": 3,
+      "dominio": 1,
+      "definicion": "Fin del progreso: establecer la justicia, entendida como igualdad. Su choque con la libertad se reduciría poco a poco, al disminuir las diferencias entre las capacidades humanas."
+    },
+    {
+      "id": "proudhon_anarquia",
+      "nombre": "anarquía",
+      "autor": "proudhon",
+      "etapa": 0,
+      "libro": "¿Qué es la propiedad?",
+      "anio": 1840,
+      "temas": [
+        "progreso",
+        "libertad"
+      ],
+      "importancia": 3,
+      "dominio": 1,
+      "definicion": "No es desorden: es un futuro en el que el gobierno sobra porque cada persona actúa bien sin autoridad externa. Se llega por un proceso largo y lento, no por un cambio inmediato de organización."
+    },
+    {
+      "id": "proudhon_progreso_contra_lo_absoluto",
+      "nombre": "progreso contra lo Absoluto",
+      "autor": "proudhon",
+      "etapa": 0,
+      "libro": "Filosofía del progreso",
+      "anio": 1851,
+      "temas": [
+        "progreso",
+        "razon"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "«Afirmo el progreso resueltamente, irrevocablemente y en todas partes, y niego lo Absoluto». Todo es movimiento y revisión; no hay un estado final definitivo."
+    },
+    {
+      "id": "proudhon_ferrocarril_de_la_libertad",
+      "nombre": "ferrocarril de la libertad",
+      "autor": "proudhon",
+      "etapa": 0,
+      "libro": "Filosofía del progreso",
+      "anio": 1851,
+      "temas": [
+        "progreso",
+        "libertad",
+        "individuo"
+      ],
+      "importancia": 4,
+      "dominio": 1,
+      "definicion": "Así llama Proudhon a la idea de progreso. La libertad y la energía de los individuos son condición del avance de la civilización, no un obstáculo."
+    },
+    {
+      "id": "renan_dominio_de_la_razon",
+      "nombre": "dominio creciente de la razón",
+      "autor": "renan",
+      "etapa": 1,
+      "libro": "El porvenir de la ciencia",
+      "anio": 1848,
+      "temas": [
+        "progreso",
+        "razon"
+      ],
+      "importancia": 3,
+      "dominio": 1,
+      "definicion": "La historia tiene una meta: la humanidad avanza, con oscilaciones, hacia un estado más perfecto en el que la razón domina al instinto y al capricho. Con la Revolución francesa toma por primera vez las riendas."
+    },
+    {
+      "id": "renan_fe_en_la_razon",
+      "nombre": "fe en la razón",
+      "autor": "renan",
+      "etapa": 1,
+      "libro": "El porvenir de la ciencia",
+      "anio": 1848,
+      "temas": [
+        "progreso",
+        "razon",
+        "dios"
+      ],
+      "importancia": 3,
+      "dominio": 1,
+      "definicion": "Hay que elegir entre dos fes: la autoridad externa de la Iglesia o la razón. Renan elige la razón y confía en que ciencia, filosofía y arte realizarán una civilización ideal de iguales."
+    },
+    {
+      "id": "renan_estado_maquina_del_progreso",
+      "nombre": "Estado, máquina del progreso",
+      "autor": "renan",
+      "etapa": 1,
+      "libro": "El porvenir de la ciencia",
+      "anio": 1848,
+      "temas": [
+        "progreso",
+        "sociedad",
+        "libertad"
+      ],
+      "importancia": 2,
+      "dominio": 1,
+      "definicion": "El Estado es la máquina del progreso. Los socialistas plantean bien el problema, pero su solución es mala porque limita la libertad individual, que ya es una conquista."
+    },
+    {
+      "id": "renan_grandes_hombres",
+      "nombre": "grandes hombres como fin",
+      "autor": "renan",
+      "etapa": 2,
+      "libro": "Diálogos filosóficos",
+      "anio": 1871,
+      "temas": [
+        "progreso",
+        "hombre"
+      ],
+      "importancia": 2,
+      "dominio": 1,
+      "definicion": "El fin de la humanidad es producir grandes hombres. La gran obra se cumplirá por la ciencia, no por la democracia."
+    },
+    {
+      "id": "renan_desigualdad_necesaria",
+      "nombre": "desigualdad necesaria",
+      "autor": "renan",
+      "etapa": 2,
+      "libro": "El porvenir de la ciencia (prefacio)",
+      "anio": 1890,
+      "temas": [
+        "progreso",
+        "sociedad"
+      ],
+      "importancia": 3,
+      "dominio": 1,
+      "definicion": "Renan abandona su optimismo igualitario: la desigualdad está escrita en la naturaleza, es consecuencia de la libertad y condición del progreso. Siempre habrá una minoría superior."
+    },
+    {
+      "id": "renan_meta_incierta",
+      "nombre": "meta incierta",
+      "autor": "renan",
+      "etapa": 2,
+      "libro": "El porvenir de la ciencia (prefacio)",
+      "anio": 1890,
+      "temas": [
+        "progreso"
+      ],
+      "importancia": 2,
+      "dominio": 1,
+      "definicion": "La ciencia puede mejorar la condición humana, pero el destino último es incierto. Solo consuela saber que «se llega necesariamente a alguna parte»."
     }
   ],
   "enlaces": [
@@ -5429,6 +5718,188 @@ window.DATOS = {
       "tipo": "afinidad",
       "fuerza": 2,
       "explicacion": "Qué queda cuando nada es intocable."
+    },
+    {
+      "origen": "tocqueville_igualdad_de_condiciones",
+      "destino": "proudhon_justicia_como_igualdad",
+      "tipo": "afinidad",
+      "fuerza": 2,
+      "explicacion": "Bury considera probable que La democracia en América influyera en Proudhon: en los dos, la historia va hacia la igualdad."
+    },
+    {
+      "origen": "tocqueville_igualdad_de_condiciones",
+      "destino": "leroux_progreso_hacia_la_igualdad",
+      "tipo": "afinidad",
+      "fuerza": 2,
+      "explicacion": "La igualdad como dirección del progreso: Tocqueville la presenta como un hecho; Leroux, como un ideal."
+    },
+    {
+      "origen": "tocqueville_igualdad_de_condiciones",
+      "destino": "comte_orden_y_progreso",
+      "tipo": "choque indirecto",
+      "fuerza": 2,
+      "explicacion": "Bury opone esta teoría a la de Comte: el progreso como igualdad frente a un orden social jerárquico."
+    },
+    {
+      "origen": "tocqueville_progreso_providencial",
+      "destino": "comte_ley_de_los_tres_estadios",
+      "tipo": "choque indirecto",
+      "fuerza": 2,
+      "explicacion": "Los dos ven un curso histórico necesario, pero uno lo atribuye a la Providencia y el otro a una ley positiva del espíritu."
+    },
+    {
+      "origen": "tocqueville_progreso_providencial",
+      "destino": "proudhon_ferrocarril_de_la_libertad",
+      "tipo": "choque indirecto",
+      "fuerza": 2,
+      "explicacion": "Un movimiento que nadie puede desviar frente a un progreso que depende de la libertad y la energía de los individuos."
+    },
+    {
+      "origen": "tocqueville_progreso_providencial",
+      "destino": "lyotard_metarrelatos",
+      "tipo": "choque indirecto",
+      "fuerza": 2,
+      "explicacion": "La marcha inevitable hacia la igualdad es el tipo de gran relato en el que la posmodernidad deja de creer."
+    },
+    {
+      "origen": "tocqueville_tirania_de_la_mayoria",
+      "destino": "mill_tirania_de_la_mayoria",
+      "tipo": "afinidad",
+      "fuerza": 3,
+      "explicacion": "Mill retoma la expresión de Tocqueville y la extiende a la presión de la opinión sobre la vida privada."
+    },
+    {
+      "origen": "tocqueville_igualdad_de_condiciones",
+      "destino": "tocqueville_tirania_de_la_mayoria",
+      "tipo": "choque indirecto",
+      "fuerza": 2,
+      "explicacion": "La misma igualdad que marca la dirección de la historia puede poner en peligro la libertad."
+    },
+    {
+      "origen": "leroux_palanca_del_progreso",
+      "destino": "leroux_solidaridad_humana",
+      "tipo": "afinidad",
+      "fuerza": 2,
+      "explicacion": "La solidaridad es el punto de apoyo que necesita la palanca del progreso."
+    },
+    {
+      "origen": "leroux_palingenesia",
+      "destino": "leroux_solidaridad_humana",
+      "tipo": "afinidad",
+      "fuerza": 3,
+      "explicacion": "La solidaridad es mística porque las generaciones pasadas renacen en nosotros."
+    },
+    {
+      "origen": "leroux_solidaridad_humana",
+      "destino": "comte_humanidad",
+      "tipo": "afinidad",
+      "fuerza": 2,
+      "explicacion": "Los dos unen a las generaciones pasadas, presentes y futuras en una sola Humanidad. Leroux añade que renacen."
+    },
+    {
+      "origen": "leroux_palingenesia",
+      "destino": "nietzsche_eterno_retorno",
+      "tipo": "choque indirecto",
+      "fuerza": 1,
+      "explicacion": "Renacer para alcanzar una meta mejor frente a repetir la misma vida sin meta alguna."
+    },
+    {
+      "origen": "leroux_progreso_hacia_la_igualdad",
+      "destino": "marx_lucha_de_clases",
+      "tipo": "choque indirecto",
+      "fuerza": 2,
+      "explicacion": "Los dos esperan el fin de las clases: Leroux por una disolución gradual, Marx por la lucha y la revolución."
+    },
+    {
+      "origen": "leroux_progreso_hacia_la_igualdad",
+      "destino": "renan_desigualdad_necesaria",
+      "tipo": "choque directo",
+      "fuerza": 3,
+      "explicacion": "Para Leroux, acercarse a la igualdad es la medida del progreso; para el último Renan, el progreso exige la desigualdad."
+    },
+    {
+      "origen": "proudhon_progreso_contra_lo_absoluto",
+      "destino": "comte_estado_positivo",
+      "tipo": "choque indirecto",
+      "fuerza": 2,
+      "explicacion": "Un progreso sin estado final frente a una historia que culmina en el estadio positivo."
+    },
+    {
+      "origen": "proudhon_progreso_contra_lo_absoluto",
+      "destino": "renan_dominio_de_la_razon",
+      "tipo": "choque indirecto",
+      "fuerza": 2,
+      "explicacion": "Proudhon niega todo término definitivo; el joven Renan cree que la historia tiene una meta de perfección."
+    },
+    {
+      "origen": "proudhon_ferrocarril_de_la_libertad",
+      "destino": "mill_individualidad",
+      "tipo": "afinidad",
+      "fuerza": 2,
+      "explicacion": "La energía y la iniciativa de los individuos son condición del progreso, en los dos."
+    },
+    {
+      "origen": "proudhon_anarquia",
+      "destino": "marx_comunismo",
+      "tipo": "choque indirecto",
+      "fuerza": 2,
+      "explicacion": "Comparten la meta de una sociedad sin Estado. Proudhon llega por un cambio moral lento; Marx, por la revolución del proletariado."
+    },
+    {
+      "origen": "proudhon_justicia_como_igualdad",
+      "destino": "renan_desigualdad_necesaria",
+      "tipo": "choque directo",
+      "fuerza": 2,
+      "explicacion": "Proudhon espera que las diferencias de capacidad se reduzcan; Renan las cree naturales y necesarias para progresar."
+    },
+    {
+      "origen": "renan_fe_en_la_razon",
+      "destino": "nietzsche_socratismo",
+      "tipo": "choque directo",
+      "fuerza": 2,
+      "explicacion": "La confianza en que la razón y la ciencia perfeccionan la vida es el optimismo que Nietzsche critica."
+    },
+    {
+      "origen": "renan_fe_en_la_razon",
+      "destino": "comte_espiritu_positivo",
+      "tipo": "afinidad",
+      "fuerza": 2,
+      "explicacion": "Los dos confían el futuro a la ciencia, aunque Renan critica a Comte por reducir la vida humana a fórmulas científicas."
+    },
+    {
+      "origen": "renan_dominio_de_la_razon",
+      "destino": "renan_meta_incierta",
+      "tipo": "choque indirecto",
+      "fuerza": 3,
+      "explicacion": "De 1848 a 1890: pasa de una historia con meta clara a solo saber que se llega a alguna parte."
+    },
+    {
+      "origen": "renan_fe_en_la_razon",
+      "destino": "renan_desigualdad_necesaria",
+      "tipo": "choque directo",
+      "fuerza": 3,
+      "explicacion": "En 1848 esperaba una civilización de iguales; en 1890 niega que los hombres puedan llegar a serlo."
+    },
+    {
+      "origen": "renan_estado_maquina_del_progreso",
+      "destino": "proudhon_anarquia",
+      "tipo": "choque directo",
+      "fuerza": 2,
+      "explicacion": "El Estado como máquina del progreso frente a un progreso que vuelve innecesario al gobierno."
+    },
+    {
+      "origen": "renan_grandes_hombres",
+      "destino": "nietzsche_superhombre",
+      "tipo": "afinidad",
+      "fuerza": 2,
+      "explicacion": "El sentido de la humanidad está en producir tipos superiores, no en la igualdad de la mayoría."
+    },
+    {
+      "origen": "renan_desigualdad_necesaria",
+      "destino": "nietzsche_moral_de_rebano",
+      "tipo": "afinidad",
+      "fuerza": 1,
+      "explicacion": "Los dos desconfían del ideal de igualdad y defienden a una minoría superior."
     }
   ]
 };

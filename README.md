@@ -90,7 +90,7 @@ La etapa 1 toma el tono más claro del color del autor y la última el más fuer
 
 ## Contenido inicial
 
-Los 256 conceptos y sus temas salen de tu lista de estudio por tema y autor, más 15 que se vieron en clase y faltaban. Si un término aparece en varios temas (por ejemplo «élan vital» en Progreso, Vida y Unidad), es un solo nodo unido a todos ellos. La importancia sale de cuánto aparece cada idea en las clases y lecturas: 5 imprescindible, 4 clave, 3 conocer, 2 si sobra tiempo, 1 casi no aparece en el material. Dominio inicial: 1. Las definiciones, años, libros y los 220 enlaces entre autores son una primera versión: **revísalos contra tus apuntes**.
+Los 273 conceptos y sus temas salen de tu lista de estudio por tema y autor, más 15 que se vieron en clase y faltaban. Otros 17 vienen del capítulo XVII de *La idea del progreso* de John Bury (Tocqueville, Leroux, Proudhon y Renan). Si un término aparece en varios temas (por ejemplo «élan vital» en Progreso, Vida y Unidad), es un solo nodo unido a todos ellos. La importancia sale de cuánto aparece cada idea en las clases y lecturas: 5 imprescindible, 4 clave, 3 conocer, 2 si sobra tiempo, 1 casi no aparece en el material. Dominio inicial: 1. Las definiciones, años, libros y los 246 enlaces entre autores son una primera versión: **revísalos contra tus apuntes**.
 
 ## Archivos
 
